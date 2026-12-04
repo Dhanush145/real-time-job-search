@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Generated data
+data/processed/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# FAISS indexes
+*.index
+*.faiss

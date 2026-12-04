@@ -1,0 +1,98 @@
+[
+  {
+    "job_id": "JOB001",
+    "title": "Python Backend Developer",
+    "company": "TechNova",
+    "description": "Develop REST APIs using Python, FastAPI, PostgreSQL and Docker. Build scalable backend applications.",
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Docker"],
+    "location": "Bengaluru",
+    "experience_years": 2,
+    "employment_type": "Full-time",
+    "salary_min": 600000,
+    "salary_max": 1000000
+  },
+  {
+    "job_id": "JOB002",
+    "title": "Machine Learning Engineer",
+    "company": "AI Labs",
+    "description": "Build machine learning models, NLP applications and deep learning pipelines using Python and PyTorch.",
+    "skills": ["Python", "Machine Learning", "NLP", "PyTorch"],
+    "location": "Bengaluru",
+    "experience_years": 1,
+    "employment_type": "Full-time",
+    "salary_min": 800000,
+    "salary_max": 1400000
+  },
+  {
+    "job_id": "JOB003",
+    "title": "Software Engineer",
+    "company": "CloudWorks",
+    "description": "Develop scalable distributed systems using C++, algorithms, data structures and Linux.",
+    "skills": ["C++", "DSA", "Linux", "Distributed Systems"],
+    "location": "Hyderabad",
+    "experience_years": 2,
+    "employment_type": "Full-time",
+    "salary_min": 700000,
+    "salary_max": 1200000
+  },
+  {
+    "job_id": "JOB004",
+    "title": "Data Scientist",
+    "company": "DataSphere",
+    "description": "Analyze large datasets, build predictive models and develop data-driven solutions using Python, SQL and statistics.",
+    "skills": ["Python", "SQL", "Statistics", "Machine Learning"],
+    "location": "Mumbai",
+    "experience_years": 1,
+    "employment_type": "Full-time",
+    "salary_min": 700000,
+    "salary_max": 1100000
+  },
+  {
+    "job_id": "JOB005",
+    "title": "Frontend Developer",
+    "company": "WebTech",
+    "description": "Build responsive web applications using React, JavaScript, TypeScript and Tailwind CSS.",
+    "skills": ["React", "JavaScript", "TypeScript", "CSS"],
+    "location": "Pune",
+    "experience_years": 1,
+    "employment_type": "Full-time",
+    "salary_min": 500000,
+    "salary_max": 900000
+  },
+  {
+    "job_id": "JOB006",
+    "title": "NLP Research Engineer",
+    "company": "IntelliAI",
+    "description": "Research natural language processing, transformer models, semantic search and large language models.",
+    "skills": ["Python", "NLP", "Transformers", "PyTorch"],
+    "location": "Bengaluru",
+    "experience_years": 2,
+    "employment_type": "Full-time",
+    "salary_min": 900000,
+    "salary_max": 1500000
+  },
+  {
+    "job_id": "JOB007",
+    "title": "C++ Systems Engineer",
+    "company": "FinCore",
+    "description": "Develop low-latency applications, optimize memory usage and build high-performance trading systems using C++.",
+    "skills": ["C++", "Linux", "Multithreading", "Networking"],
+    "location": "Mumbai",
+    "experience_years": 3,
+    "employment_type": "Full-time",
+    "salary_min": 1200000,
+    "salary_max": 2000000
+  },
+  {
+    "job_id": "JOB008",
+    "title": "Data Engineer",
+    "company": "CloudData",
+    "description": "Build data pipelines using Python, Apache Spark, Kafka and distributed data processing technologies.",
+    "skills": ["Python", "Spark", "Kafka", "SQL"],
+    "location": "Hyderabad",
+    "experience_years": 2,
+    "employment_type": "Full-time",
+    "salary_min": 800000,
+    "salary_max": 1300000
+  }
+]
