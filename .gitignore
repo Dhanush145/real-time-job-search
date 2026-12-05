@@ -1,31 +1,101 @@
-# Virtual environments
-venv/
-.venv/
-
-# Python cache
+# ==============================
+# Python
+# ==============================
 __pycache__/
 *.py[cod]
+*.pyd
+*.so
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
 # IDE
+# ==============================
 .vscode/
 .idea/
+*.swp
 
-# Environment variables
-.env
-
+# ==============================
 # Logs
+# ==============================
 *.log
+logs/
 
-# Generated data
+# ==============================
+# Generated Data
+# ==============================
 data/processed/
+data/faiss/
+data/embeddings/
 
-# Model files
+# Keep raw sample datasets
+!data/raw/
+!data/raw/**
+
+# ==============================
+# Machine Learning Models
+# ==============================
+models/
+checkpoints/
 *.pt
 *.pth
 *.onnx
 *.safetensors
+*.gguf
 
-# FAISS indexes
+# ==============================
+# FAISS
+# ==============================
 *.index
 *.faiss
+
+# ==============================
+# Docker
+# ==============================
+# Local Docker volumes and runtime data
+docker-data/
+elasticsearch-data/
+volumes/
+
+# Docker logs
+docker-compose.override.yml
+
+# ==============================
+# Elasticsearch
+# ==============================
+elasticsearch/
+*.snapshot
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.bak
+*.orig
