@@ -39,7 +39,20 @@ def run_hybrid_search(
             print(
                 f"Retrieved by: {', '.join(job['retrieved_by'])}"
             )
+            
+            print(
+                f"RRF Score: {job['rrf_score']:.6f}"
+            )
 
+            print(
+                f"Cross-Encoder Score: {job['rerank_score']:.4f}"
+            )
+
+            print(
+                f"Retrieved by: {', '.join(job['retrieved_by'])}"
+            )
+            print(f"Ranking method: {response['ranking']}")
+            
             print("-" * 50)
 
     finally:
