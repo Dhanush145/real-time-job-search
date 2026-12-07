@@ -1,0 +1,23 @@
+
+[
+  {
+    "query": "Python machine learning NLP engineer",
+    "relevant_job_ids": ["JOB002", "JOB006", "JOB004"]
+  },
+  {
+    "query": "C++ systems programming Linux multithreading",
+    "relevant_job_ids": ["JOB007", "JOB003"]
+  },
+  {
+    "query": "Data engineering Spark Kafka pipelines",
+    "relevant_job_ids": ["JOB008"]
+  },
+  {
+    "query": "React frontend TypeScript developer",
+    "relevant_job_ids": ["JOB005"]
+  },
+  {
+    "query": "Python backend FastAPI PostgreSQL developer",
+    "relevant_job_ids": ["JOB001"]
+  }
+]

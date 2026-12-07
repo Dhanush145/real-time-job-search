@@ -1,0 +1,39 @@
+{
+    "k": 5,
+    "query_count": 5,
+    "mean_recall_at_k": 1.0,
+    "mean_mrr": 1.0,
+    "mean_ndcg_at_k": 1.0,
+    "per_query": [
+        {
+            "query": "Python machine learning NLP engineer",
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0
+        },
+        {
+            "query": "C++ systems programming Linux multithreading",
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0
+        },
+        {
+            "query": "Data engineering Spark Kafka pipelines",
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0
+        },
+        {
+            "query": "React frontend TypeScript developer",
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0
+        },
+        {
+            "query": "Python backend FastAPI PostgreSQL developer",
+            "recall_at_k": 1.0,
+            "mrr": 1.0,
+            "ndcg_at_k": 1.0
+        }
+    ]
+}
