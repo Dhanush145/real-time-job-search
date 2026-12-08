@@ -56,6 +56,37 @@ class FAISSService:
         )
 
         print(f"Added {len(embeddings)} vectors")
+        
+    
+    def remove_embeddings(self, vector_ids: np.ndarray) -> int:
+        """
+        Remove vectors from the FAISS index using their IDs.
+
+        Returns:
+            Number of vectors successfully removed.
+        """
+
+        vector_ids = np.asarray(vector_ids, dtype=np.int64)
+
+        if vector_ids.ndim != 1:
+            raise ValueError("Vector IDs must be a 1D array")
+
+        if np.any(vector_ids < 0):
+            raise ValueError("Vector IDs cannot be negative")
+
+        if len(np.unique(vector_ids)) != len(vector_ids):
+            raise ValueError("Duplicate vector IDs detected")
+
+        if len(vector_ids) == 0:
+            return 0
+
+        removed_count = self.index.remove_ids(vector_ids)
+
+        print(f"Removed {removed_count} vectors")
+
+        return int(removed_count)
+
+    
 
     def search(
         self,

@@ -7,6 +7,7 @@ from fastapi import FastAPI
 from app.api.search import router
 from app.core.config import settings
 from app.services.hybrid_search import HybridSearchService
+from app.api.jobs import router as jobs_router
 
 
 logging.basicConfig(
@@ -30,6 +31,14 @@ async def lifespan(app: FastAPI):
         search_service = HybridSearchService()
 
         app.state.search_service = search_service
+        
+        from app.indexing.incremental_indexer import IncrementalIndexingService
+
+        indexing_service = IncrementalIndexingService(
+                search_service
+            )
+
+        app.state.indexing_service = indexing_service
 
         logger.info("Search service initialized successfully")
 
@@ -63,6 +72,11 @@ app.include_router(
     tags=["Job Search"]
 )
 
+app.include_router(
+    jobs_router,
+    prefix=settings.API_PREFIX,
+    tags=["Job Management"]
+)
 
 @app.get("/")
 def root():
