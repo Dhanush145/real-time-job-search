@@ -1,7 +1,7 @@
+
 services:
   elasticsearch:
     image: docker.elastic.co/elasticsearch/elasticsearch:9.5.7
-
     container_name: job-search-elasticsearch
 
     environment:
@@ -17,13 +17,39 @@ services:
 
     healthcheck:
       test:
-        [
-          "CMD-SHELL",
-          "curl -fsS http://localhost:9200/_cluster/health || exit 1"
-        ]
+        - CMD-SHELL
+        - curl -fsS http://localhost:9200/_cluster/health || exit 1
       interval: 10s
       timeout: 5s
       retries: 20
 
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: job-search-api
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    environment:
+      - ELASTICSEARCH_URL=http://elasticsearch:9200
+      - HF_HOME=/models
+      - PYTHONUNBUFFERED=1
+
+    volumes:
+      - ./data:/app/data
+      - model_cache:/models
+
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+
+    restart: unless-stopped
+
 volumes:
   elasticsearch_data:
+  model_cache:

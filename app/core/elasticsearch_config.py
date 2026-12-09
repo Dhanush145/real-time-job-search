@@ -1,12 +1,16 @@
-from elasticsearch import Elasticsearch
 
+import os
 
-ELASTICSEARCH_URL = "http://localhost:9200"
+ELASTICSEARCH_URL = os.getenv(
+    "ELASTICSEARCH_URL",
+    "http://localhost:9200"
+)
 
 INDEX_NAME = "job_listings"
 
 
 def get_elasticsearch_client():
+    from elasticsearch import Elasticsearch
 
     client = Elasticsearch(
         ELASTICSEARCH_URL,
@@ -15,7 +19,7 @@ def get_elasticsearch_client():
 
     if not client.ping():
         raise ConnectionError(
-            "Could not connect to Elasticsearch"
+            f"Cannot connect to Elasticsearch at {ELASTICSEARCH_URL}"
         )
 
     return client
