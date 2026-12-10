@@ -99,3 +99,6 @@ desktop.ini
 *.tmp
 *.bak
 *.orig
+
+# External real job dataset
+data/raw/it_jobs.csv
