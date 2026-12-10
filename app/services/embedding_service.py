@@ -58,3 +58,17 @@ class EmbeddingService:
             document_embeddings,
             query_embedding
         )
+        
+    
+    
+    def warm_up(self):
+        """Run one inference during startup to initialize the model."""
+
+        self.model.encode(
+            "Warmup query for semantic job search",
+            convert_to_numpy=True,
+            normalize_embeddings=True,
+            show_progress_bar=False
+        )
+
+        print("Embedding model warm-up completed.")

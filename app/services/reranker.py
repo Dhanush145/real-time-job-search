@@ -85,3 +85,21 @@ class CrossEncoderReranker:
         )
 
         return reranked[:top_k]
+    
+    
+    
+    def warm_up(self):
+        """Run one inference during startup to initialize the reranker."""
+
+        self.model.predict(
+            [
+                (
+                    "Python machine learning engineer",
+                    "Python engineer with machine learning and NLP experience"
+                )
+            ],
+            batch_size=1,
+            show_progress_bar=False
+        )
+
+        print("Cross-Encoder warm-up completed.")

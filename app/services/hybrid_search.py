@@ -1,5 +1,9 @@
 
 import json
+
+import time
+import logging
+
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
@@ -11,6 +15,7 @@ from app.services.reranker import CrossEncoderReranker
 
 from app.core.elasticsearch_config import get_elasticsearch_client
 
+logger = logging.getLogger(__name__)
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 
@@ -21,7 +26,9 @@ INDEX_DIR = BASE_DIR / "data" / "faiss"
 class HybridSearchService:
 
     def __init__(self):
-
+        
+        self.reranker = CrossEncoderReranker()
+        
         # --------------------------------------------------
         # 1. Initialize embedding model
         # --------------------------------------------------
@@ -88,6 +95,17 @@ class HybridSearchService:
 
         self.reranker = CrossEncoderReranker()
 
+        # --------------------------------------------------
+        # 7. Warm up inference models
+        # --------------------------------------------------
+
+        logger.info("Warming up inference models...")
+
+        self.embedding_service.warm_up()
+        self.reranker.warm_up()
+
+        logger.info("All inference models are ready.")
+        
     # ======================================================
     # SEMANTIC RETRIEVAL
     # ======================================================
@@ -162,6 +180,7 @@ class HybridSearchService:
     # HYBRID SEARCH + RRF + RERANKING
     # ======================================================
 
+
     def search(
         self,
         query: str,
@@ -169,11 +188,10 @@ class HybridSearchService:
         candidate_k: int = 20,
         location: str | None = None
     ):
+        total_start = time.perf_counter()
+        timings = {}
 
-        # --------------------------------------------------
         # 1. Validate input
-        # --------------------------------------------------
-
         if not isinstance(query, str) or not query.strip():
             raise ValueError("Search query cannot be empty")
 
@@ -187,40 +205,69 @@ class HybridSearchService:
 
         query = query.strip()
 
-        # --------------------------------------------------
         # 2. Generate query embedding
-        # --------------------------------------------------
+        stage_start = time.perf_counter()
 
         query_embedding = (
             self.embedding_service.generate_embedding(query)
         )
 
-        # --------------------------------------------------
+        timings["embedding_ms"] = (
+            time.perf_counter() - stage_start
+        ) * 1000
+
         # 3. Run FAISS and BM25 concurrently
-        # --------------------------------------------------
+        def timed_semantic_search():
+            start = time.perf_counter()
 
-        with ThreadPoolExecutor(max_workers=2) as executor:
-
-            semantic_future = executor.submit(
-                self.semantic_retrieval,
+            result = self.semantic_retrieval(
                 query_embedding,
                 candidate_k,
                 location
             )
 
-            keyword_future = executor.submit(
-                self.keyword_retrieval,
+            timings["faiss_ms"] = (
+                time.perf_counter() - start
+            ) * 1000
+
+            return result
+
+        def timed_keyword_search():
+            start = time.perf_counter()
+
+            result = self.keyword_retrieval(
                 query,
                 candidate_k,
                 location
             )
 
+            timings["bm25_ms"] = (
+                time.perf_counter() - start
+            ) * 1000
+
+            return result
+
+        parallel_start = time.perf_counter()
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+
+            semantic_future = executor.submit(
+                timed_semantic_search
+            )
+
+            keyword_future = executor.submit(
+                timed_keyword_search
+            )
+
             semantic_results = semantic_future.result()
             keyword_results = keyword_future.result()
 
-        # --------------------------------------------------
+        timings["parallel_retrieval_ms"] = (
+            time.perf_counter() - parallel_start
+        ) * 1000
+
         # 4. Reciprocal Rank Fusion
-        # --------------------------------------------------
+        stage_start = time.perf_counter()
 
         fused_results = self.rrf_service.fuse(
             ranked_lists=[
@@ -230,23 +277,24 @@ class HybridSearchService:
             top_k=candidate_k
         )
 
-        # --------------------------------------------------
-        # 5. Attach complete job metadata
-        # --------------------------------------------------
+        timings["rrf_ms"] = (
+            time.perf_counter() - stage_start
+        ) * 1000
+
+        # 5. Attach job metadata
+        stage_start = time.perf_counter()
 
         candidates = []
 
         for result in fused_results:
 
             job_id = result["job_id"]
-
             job = self.jobs_by_id.get(job_id)
 
             if job is None:
                 continue
 
             source_scores = result["source_scores"]
-
             sources = []
 
             if 0 in source_scores:
@@ -263,9 +311,12 @@ class HybridSearchService:
                 "source_scores": source_scores
             })
 
-        # --------------------------------------------------
+        timings["metadata_ms"] = (
+            time.perf_counter() - stage_start
+        ) * 1000
+
         # 6. Cross-Encoder reranking
-        # --------------------------------------------------
+        stage_start = time.perf_counter()
 
         reranked_results = self.reranker.rerank(
             query=query,
@@ -273,9 +324,12 @@ class HybridSearchService:
             top_k=top_k
         )
 
-        # --------------------------------------------------
-        # 7. Build API response
-        # --------------------------------------------------
+        timings["reranking_ms"] = (
+            time.perf_counter() - stage_start
+        ) * 1000
+
+        # 7. Build response
+        stage_start = time.perf_counter()
 
         final_results = []
 
@@ -287,47 +341,48 @@ class HybridSearchService:
             job = result["job"]
 
             final_results.append({
-
                 "rank": rank,
-
                 "job_id": result["job_id"],
-
                 "title": job["title"],
-
                 "company": job["company"],
-
                 "location": job["location"],
-
                 "skills": job["skills"],
-
                 "experience_years": job["experience_years"],
-
                 "employment_type": job["employment_type"],
-
                 "rrf_score": result["rrf_score"],
-
                 "rerank_score": result["rerank_score"],
-
                 "retrieved_by": result["retrieved_by"],
-
                 "source_scores": result["source_scores"]
             })
 
-        return {
-
+        response = {
             "query": query,
-
             "total_results": len(final_results),
-
-            "retrieval": [
-                "FAISS",
-                "BM25"
-            ],
-
+            "retrieval": ["FAISS", "BM25"],
             "ranking": "Cross-Encoder",
-
             "results": final_results
         }
+
+        timings["response_build_ms"] = (
+            time.perf_counter() - stage_start
+        ) * 1000
+
+        timings["total_ms"] = (
+            time.perf_counter() - total_start
+        ) * 1000
+
+        # 8. Log performance metrics
+        logger.info(
+            "SEARCH_PROFILE query=%r timings_ms=%s",
+            query,
+            {
+                key: round(value, 3)
+                for key, value in timings.items()
+            }
+        )
+
+        return response
+
 
     # ======================================================
     # RESOURCE CLEANUP
