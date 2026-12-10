@@ -26,9 +26,7 @@ INDEX_DIR = BASE_DIR / "data" / "faiss"
 class HybridSearchService:
 
     def __init__(self):
-        
-        self.reranker = CrossEncoderReranker()
-        
+
         # --------------------------------------------------
         # 1. Initialize embedding model
         # --------------------------------------------------
@@ -61,7 +59,7 @@ class HybridSearchService:
         # --------------------------------------------------
 
         with open(
-            DATA_DIR / "clean_jobs.json",
+            DATA_DIR / "all_jobs.json",
             "r",
             encoding="utf-8"
         ) as file:

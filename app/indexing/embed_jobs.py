@@ -1,4 +1,5 @@
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -8,89 +9,88 @@ from app.services.embedding_service import EmbeddingService
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 
-INPUT_FILE = BASE_DIR / "data" / "processed" / "clean_jobs.json"
+# Use the unified dataset: original sample jobs + imported historical jobs.
+INPUT_FILE = BASE_DIR / "data" / "processed" / "all_jobs.json"
 
 OUTPUT_DIR = BASE_DIR / "data" / "processed"
-
 EMBEDDINGS_FILE = OUTPUT_DIR / "job_embeddings.npy"
-
 JOB_IDS_FILE = OUTPUT_DIR / "job_ids.json"
 
 
 def prepare_job_text(job: dict) -> str:
-    """
-    Combine important job fields into one searchable document.
-    """
+    """Convert one normalized job record into searchable text."""
+    skills = job.get("skills") or []
 
-    return f"""
-    Job Title: {job['title']}
-
-    Company: {job['company']}
-
-    Skills: {', '.join(job['skills'])}
-
-    Description: {job['description']}
-
-    Location: {job['location']}
-
-    Experience: {job['experience_years']} years
-
-    Employment Type: {job['employment_type']}
-    """.strip()
+    return "\n".join([
+        f"Job Title: {job.get('title') or ''}",
+        f"Company: {job.get('company') or ''}",
+        f"Skills: {', '.join(skills)}",
+        f"Description: {job.get('description') or ''}",
+        f"Location: {job.get('location') or ''}",
+        f"Experience: {job.get('experience_years') if job.get('experience_years') is not None else 'Not specified'}",
+        f"Employment Type: {job.get('employment_type') or ''}",
+    ]).strip()
 
 
 def generate_job_embeddings():
+    if not INPUT_FILE.exists():
+        raise FileNotFoundError(
+            f"Unified dataset not found: {INPUT_FILE}. "
+            "Run: python -m app.indexing.prepare_all_jobs"
+        )
 
-    with open(INPUT_FILE, "r", encoding="utf-8") as file:
+    with INPUT_FILE.open("r", encoding="utf-8") as file:
         jobs = json.load(file)
 
-    if not jobs:
-        raise ValueError("No jobs available for embedding generation")
+    if not isinstance(jobs, list) or not jobs:
+        raise ValueError("Unified job dataset is empty or invalid")
 
-    print(f"Loaded {len(jobs)} jobs")
+    job_ids = [job["job_id"] for job in jobs]
 
-    # Prepare text documents
-    job_texts = [
-        prepare_job_text(job)
-        for job in jobs
-    ]
+    if len(job_ids) != len(set(job_ids)):
+        raise ValueError("Duplicate job IDs found in all_jobs.json")
 
-    # Initialize embedding service
+    print(f"Loaded jobs: {len(jobs)}")
+
+    job_texts = [prepare_job_text(job) for job in jobs]
+
     embedding_service = EmbeddingService()
 
-    # Generate vectors
+    print("Generating embeddings. This may take several minutes...")
     embeddings = embedding_service.generate_embeddings(job_texts)
+    embeddings = np.asarray(embeddings, dtype=np.float32)
 
-    # Validate dimensions
-    assert embeddings.shape == (
-        len(jobs),
-        embedding_service.dimension
-    )
+    expected_shape = (len(jobs), embedding_service.dimension)
+    if embeddings.shape != expected_shape:
+        raise ValueError(
+            f"Embedding shape mismatch: expected {expected_shape}, "
+            f"received {embeddings.shape}"
+        )
 
-    # Save embeddings
+    if not np.isfinite(embeddings).all():
+        raise ValueError("Embeddings contain NaN or infinite values")
+
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    np.save(EMBEDDINGS_FILE, embeddings)
+    # Write temporary files first so an interrupted run does not leave
+    # partially written final artifacts.
+    embeddings_tmp = EMBEDDINGS_FILE.with_suffix(".npy.tmp")
+    job_ids_tmp = JOB_IDS_FILE.with_suffix(".json.tmp")
 
-    # Save corresponding job IDs
-    job_ids = [
-        job["job_id"]
-        for job in jobs
-    ]
+    with embeddings_tmp.open("wb") as file:
+        np.save(file, embeddings)
 
-    with open(JOB_IDS_FILE, "w", encoding="utf-8") as file:
-        json.dump(job_ids, file, indent=4)
+    with job_ids_tmp.open("w", encoding="utf-8") as file:
+        json.dump(job_ids, file, indent=2)
+
+    os.replace(embeddings_tmp, EMBEDDINGS_FILE)
+    os.replace(job_ids_tmp, JOB_IDS_FILE)
 
     print("\n========== EMBEDDING REPORT ==========")
-
     print(f"Total jobs: {len(jobs)}")
-
     print(f"Embedding shape: {embeddings.shape}")
-
     print(f"Vector dimensions: {embeddings.shape[1]}")
-
     print(f"Embeddings saved: {EMBEDDINGS_FILE}")
-
     print(f"Job IDs saved: {JOB_IDS_FILE}")
 
 
