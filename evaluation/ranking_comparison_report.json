@@ -1,0 +1,436 @@
+{
+    "evaluation_type": "RRF vs Cross-Encoder ranking comparison",
+    "label_source": "Ollama qwen2.5:3b",
+    "candidate_pool_size_per_query": 10,
+    "retrieval_candidate_k": 60,
+    "query_count": 8,
+    "averages": {
+        "rrf": {
+            "precision@5": 0.95,
+            "recall@5": 0.590625,
+            "ndcg@5": 0.8629420986549373,
+            "precision@10": 0.825,
+            "recall@10": 1.0,
+            "ndcg@10": 0.9443213062842126,
+            "mrr": 1.0
+        },
+        "cross_encoder": {
+            "precision@5": 0.875,
+            "recall@5": 0.5420138888888889,
+            "ndcg@5": 0.7602335971569274,
+            "precision@10": 0.825,
+            "recall@10": 1.0,
+            "ndcg@10": 0.8940889205460333,
+            "mrr": 1.0
+        },
+        "improvement": {
+            "precision@5": -0.07499999999999996,
+            "recall@5": -0.04861111111111105,
+            "ndcg@5": -0.10270850149800992,
+            "precision@10": 0.0,
+            "recall@10": 0.0,
+            "ndcg@10": -0.05023238573817934,
+            "mrr": 0.0
+        }
+    },
+    "per_query_results": [
+        {
+            "query": "Python backend developer with FastAPI PostgreSQL Docker",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5555555555555556,
+                "ndcg@5": 0.7630543794998468,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9078810691574111,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 0.8,
+                "recall@5": 0.4444444444444444,
+                "ndcg@5": 0.6204431086377277,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.8748080710659217,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 2,
+            "rankings": {
+                "rrf": [
+                    "JOB001",
+                    "JOB-004261",
+                    "JOB-017343",
+                    "JOB-014821",
+                    "JOB-012073",
+                    "JOB-005195",
+                    "JOB-003093",
+                    "JOB-018815",
+                    "JOB-016544",
+                    "JOB-010399"
+                ],
+                "cross_encoder": [
+                    "JOB001",
+                    "JOB-004261",
+                    "JOB-003093",
+                    "JOB-010399",
+                    "JOB-012073",
+                    "JOB-017343",
+                    "JOB-014821",
+                    "JOB-018815",
+                    "JOB-005195",
+                    "JOB-016544"
+                ]
+            }
+        },
+        {
+            "query": "C++ systems programmer Linux multithreading low latency",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 0.6,
+                "recall@5": 0.6,
+                "ndcg@5": 0.8404208004991284,
+                "precision@10": 0.5,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9642465571384257,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 0.6,
+                "recall@5": 0.6,
+                "ndcg@5": 0.6762134226951657,
+                "precision@10": 0.5,
+                "recall@10": 1.0,
+                "ndcg@10": 0.8849605123138912,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 2.6,
+            "rankings": {
+                "rrf": [
+                    "JOB-003246",
+                    "JOB-005690",
+                    "JOB-005611",
+                    "JOB-007260",
+                    "JOB-007464",
+                    "JOB-005988",
+                    "JOB-002250",
+                    "JOB-026415",
+                    "JOB-005732",
+                    "JOB-002698"
+                ],
+                "cross_encoder": [
+                    "JOB-003246",
+                    "JOB-005732",
+                    "JOB-002250",
+                    "JOB-005988",
+                    "JOB-007260",
+                    "JOB-007464",
+                    "JOB-005611",
+                    "JOB-005690",
+                    "JOB-026415",
+                    "JOB-002698"
+                ]
+            }
+        },
+        {
+            "query": "Machine learning engineer PyTorch NLP deep learning",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5555555555555556,
+                "ndcg@5": 0.8027478044303603,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9398310207754419,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5555555555555556,
+                "ndcg@5": 0.8777221344374128,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9447646351144908,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 2.4,
+            "rankings": {
+                "rrf": [
+                    "JOB-003501",
+                    "JOB-010625",
+                    "JOB002",
+                    "JOB-000217",
+                    "JOB-005638",
+                    "JOB-011453",
+                    "JOB-016960",
+                    "JOB-019138",
+                    "JOB-011666",
+                    "JOB-016074"
+                ],
+                "cross_encoder": [
+                    "JOB002",
+                    "JOB-005638",
+                    "JOB-011453",
+                    "JOB-003501",
+                    "JOB-000217",
+                    "JOB-016960",
+                    "JOB-016074",
+                    "JOB-019138",
+                    "JOB-011666",
+                    "JOB-010625"
+                ]
+            }
+        },
+        {
+            "query": "Data engineer Spark Kafka ETL data pipelines",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5,
+                "ndcg@5": 1.0,
+                "precision@10": 1.0,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9942224537445509,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5,
+                "ndcg@5": 0.9030970842075382,
+                "precision@10": 1.0,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9724705483646786,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 2.2,
+            "rankings": {
+                "rrf": [
+                    "JOB-022122",
+                    "JOB-024002",
+                    "JOB-017992",
+                    "JOB-018422",
+                    "JOB-014739",
+                    "JOB-025650",
+                    "JOB-011573",
+                    "JOB-016465",
+                    "JOB-011558",
+                    "JOB-021435"
+                ],
+                "cross_encoder": [
+                    "JOB-024002",
+                    "JOB-014739",
+                    "JOB-011573",
+                    "JOB-018422",
+                    "JOB-022122",
+                    "JOB-025650",
+                    "JOB-011558",
+                    "JOB-016465",
+                    "JOB-021435",
+                    "JOB-017992"
+                ]
+            }
+        },
+        {
+            "query": "Data scientist Python SQL statistics analytics",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.625,
+                "ndcg@5": 0.6244065393518927,
+                "precision@10": 0.8,
+                "recall@10": 1.0,
+                "ndcg@10": 0.819090818299421,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.625,
+                "ndcg@5": 0.7436487957706598,
+                "precision@10": 0.8,
+                "recall@10": 1.0,
+                "ndcg@10": 0.8426122338604892,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 3.6,
+            "rankings": {
+                "rrf": [
+                    "JOB-022323",
+                    "JOB-018130",
+                    "JOB-011708",
+                    "JOB-023209",
+                    "JOB-023292",
+                    "JOB004",
+                    "JOB-009141",
+                    "JOB-019969",
+                    "JOB-021631",
+                    "JOB-017558"
+                ],
+                "cross_encoder": [
+                    "JOB-023209",
+                    "JOB004",
+                    "JOB-018130",
+                    "JOB-021631",
+                    "JOB-009141",
+                    "JOB-017558",
+                    "JOB-022323",
+                    "JOB-011708",
+                    "JOB-023292",
+                    "JOB-019969"
+                ]
+            }
+        },
+        {
+            "query": "DevOps engineer Kubernetes Docker AWS CI CD",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5,
+                "ndcg@5": 1.0,
+                "precision@10": 1.0,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9912371543266704,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5,
+                "ndcg@5": 0.9250256699929476,
+                "precision@10": 1.0,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9872375505508731,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 3,
+            "rankings": {
+                "rrf": [
+                    "JOB-001474",
+                    "JOB-002682",
+                    "JOB-004024",
+                    "JOB-000374",
+                    "JOB-003265",
+                    "JOB-004875",
+                    "JOB-005377",
+                    "JOB-002173",
+                    "JOB-002871",
+                    "JOB-004162"
+                ],
+                "cross_encoder": [
+                    "JOB-001474",
+                    "JOB-002173",
+                    "JOB-003265",
+                    "JOB-002682",
+                    "JOB-004875",
+                    "JOB-002871",
+                    "JOB-004162",
+                    "JOB-000374",
+                    "JOB-004024",
+                    "JOB-005377"
+                ]
+            }
+        },
+        {
+            "query": "Frontend developer React TypeScript JavaScript",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.8333333333333334,
+                "ndcg@5": 0.9478815954653227,
+                "precision@10": 0.6,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9524134788260703,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 0.8,
+                "recall@5": 0.6666666666666666,
+                "ndcg@5": 0.5941096898649004,
+                "precision@10": 0.6,
+                "recall@10": 1.0,
+                "ndcg@10": 0.7320840337385139,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 2.6,
+            "rankings": {
+                "rrf": [
+                    "JOB-003549",
+                    "JOB-001152",
+                    "JOB-000404",
+                    "JOB-004363",
+                    "JOB-001953",
+                    "JOB-006091",
+                    "JOB-004566",
+                    "JOB-001425",
+                    "JOB-002184",
+                    "JOB-001176"
+                ],
+                "cross_encoder": [
+                    "JOB-001152",
+                    "JOB-004566",
+                    "JOB-000404",
+                    "JOB-001953",
+                    "JOB-003549",
+                    "JOB-002184",
+                    "JOB-001425",
+                    "JOB-001176",
+                    "JOB-006091",
+                    "JOB-004363"
+                ]
+            }
+        },
+        {
+            "query": "Full stack developer Python React REST APIs",
+            "candidate_count": 10,
+            "rrf_metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5555555555555556,
+                "ndcg@5": 0.9250256699929476,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9856478980057098,
+                "mrr": 1.0
+            },
+            "cross_encoder_metrics": {
+                "precision@5": 0.8,
+                "recall@5": 0.4444444444444444,
+                "ndcg@5": 0.7416088716490667,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9137737793594077,
+                "mrr": 1.0
+            },
+            "average_absolute_rank_movement": 3.6,
+            "rankings": {
+                "rrf": [
+                    "JOB-005023",
+                    "JOB-002702",
+                    "JOB-003692",
+                    "JOB-002869",
+                    "JOB-006435",
+                    "JOB-002884",
+                    "JOB-001946",
+                    "JOB-001977",
+                    "JOB-002928",
+                    "JOB-000742"
+                ],
+                "cross_encoder": [
+                    "JOB-001946",
+                    "JOB-000742",
+                    "JOB-002702",
+                    "JOB-002869",
+                    "JOB-002928",
+                    "JOB-003692",
+                    "JOB-005023",
+                    "JOB-006435",
+                    "JOB-002884",
+                    "JOB-001977"
+                ]
+            }
+        }
+    ],
+    "limitations": [
+        "Relevance judgments are LLM-generated and not necessarily human verified.",
+        "Comparison is restricted to the same labeled top-10 candidate set.",
+        "Metrics measure ranking quality within that candidate set, not retrieval recall across the entire corpus.",
+        "The RRF ordering is reconstructed using the current retrieval indexes."
+    ]
+}

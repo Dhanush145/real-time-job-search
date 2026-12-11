@@ -1,0 +1,1909 @@
+[
+    {
+        "query": "Python backend developer with FastAPI PostgreSQL Docker",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB001",
+                "title": "Python Backend Developer",
+                "company": "TechNova",
+                "location": "Bengaluru",
+                "skills": [
+                    "python",
+                    "fastapi",
+                    "postgresql",
+                    "docker"
+                ],
+                "experience_years": 2,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.032018442622950824,
+                "rerank_score": 8.121177673339844,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-004261",
+                "title": "Middle Python Backend Developer",
+                "company": "Plexteq",
+                "location": "Not specified",
+                "skills": [
+                    "Django",
+                    "Docker",
+                    "FastAPI",
+                    "Kafka",
+                    "Linux",
+                    "Microservices",
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.03057889822595705,
+                "rerank_score": 5.879429817199707,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-003093",
+                "title": "Backend Engineer (Python)",
+                "company": "Sentinel Marine solutions",
+                "location": "Not specified",
+                "skills": [
+                    "Django",
+                    "Docker",
+                    "PostgreSQL",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.022060522060522062,
+                "rerank_score": 5.566286087036133,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-010399",
+                "title": "Backend Developer",
+                "company": "Social Prime Marketing",
+                "location": "Not specified",
+                "skills": [
+                    "Django",
+                    "Docker",
+                    "FastAPI",
+                    "Flask",
+                    "Linux",
+                    "MySQL",
+                    "Python",
+                    "Redis"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014084507042253521,
+                "rerank_score": 5.236525058746338,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-012073",
+                "title": "Backend Software Engineer (Python)",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Docker",
+                    "FastAPI",
+                    "Git",
+                    "Go",
+                    "Kafka",
+                    "Kubernetes",
+                    "Linux",
+                    "PostgreSQL",
+                    "Pytest",
+                    "Python",
+                    "Redis",
+                    "Rust",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02490096208262592,
+                "rerank_score": 5.176854133605957,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-017343",
+                "title": "Python Developer FastAPI SQL Data",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Azure",
+                    "FastAPI",
+                    "PostgreSQL",
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.029827662395050816,
+                "rerank_score": 5.16413688659668,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-014821",
+                "title": "Backend Engineer (Python)",
+                "company": "Risiq GmbH",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Docker",
+                    "FastAPI",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02854251012145749,
+                "rerank_score": 4.9690046310424805,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-018815",
+                "title": "Python Backend & Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Data Engineering",
+                    "Docker",
+                    "ETL",
+                    "FastAPI",
+                    "Go",
+                    "Kubernetes",
+                    "PostgreSQL",
+                    "Python",
+                    "Redis"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02104700854700855,
+                "rerank_score": 4.734842300415039,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-005195",
+                "title": "Middle Python Backend Developer (iGaming)",
+                "company": "Ejaw",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CSS",
+                    "Django",
+                    "Docker",
+                    "Flask",
+                    "Google Cloud",
+                    "JavaScript",
+                    "MySQL",
+                    "PostgreSQL",
+                    "Python",
+                    "QA"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.0246415770609319,
+                "rerank_score": 4.546764373779297,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-016544",
+                "title": "Senior Backend Engineer",
+                "company": "DigiUsher",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Azure",
+                    "Docker",
+                    "FastAPI",
+                    "Kubernetes",
+                    "NumPy",
+                    "PostgreSQL",
+                    "Python",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014925373134328358,
+                "rerank_score": 4.423367977142334,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "C++ systems programmer Linux multithreading low latency",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB-003246",
+                "title": "Low Latency C++ Developer",
+                "company": "Lynx Capital",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Linux"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.03278688524590164,
+                "rerank_score": 6.235043525695801,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-005732",
+                "title": "C++ software engineer",
+                "company": "Atto Trading",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Linux",
+                    "Multithreading",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.012345679012345678,
+                "rerank_score": 4.405116081237793,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-002250",
+                "title": "C++ (support) Engineer",
+                "company": "ITExpert",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Linux"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015384615384615385,
+                "rerank_score": 2.895298480987549,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-005988",
+                "title": "Network Game Programmer (C++, UE4)",
+                "company": "4A Games Ukraine",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Azure",
+                    "C++",
+                    "Linux"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.023137254901960787,
+                "rerank_score": 2.661794662475586,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-007260",
+                "title": "Sr. Software Engineer -- Low-Latency Systems",
+                "company": "Jito Labs",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Rust"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02832415420928403,
+                "rerank_score": 2.2328898906707764,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-007464",
+                "title": "Sr. Software Engineer -- Low-Latency Systems",
+                "company": "Jito Labs",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Rust"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02821869488536155,
+                "rerank_score": 2.2328898906707764,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-005611",
+                "title": "C++ (Linux) Engineer IRC117313",
+                "company": "GlobalLogic",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Linux",
+                    "Multithreading"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.03057889822595705,
+                "rerank_score": 1.5094341039657593,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-005690",
+                "title": "Linux C/C++ Engineer",
+                "company": "GlobalLogic",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Linux",
+                    "Multithreading"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.031009615384615385,
+                "rerank_score": 1.3107361793518066,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-026415",
+                "title": "Software Developer",
+                "company": "Ather Digital",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.013157894736842105,
+                "rerank_score": 1.280040979385376,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-002698",
+                "title": "Senior Android C++ Engineer",
+                "company": "GlobalLogic",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Git",
+                    "Java",
+                    "Linux",
+                    "Multithreading"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.011904761904761904,
+                "rerank_score": 1.2628287076950073,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "Machine learning engineer PyTorch NLP deep learning",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB002",
+                "title": "Machine Learning Engineer",
+                "company": "AI Labs",
+                "location": "Bengaluru",
+                "skills": [
+                    "python",
+                    "machine learning",
+                    "nlp",
+                    "pytorch"
+                ],
+                "experience_years": 1,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.028125,
+                "rerank_score": 7.34570837020874,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-005638",
+                "title": "Machine Learning with Python",
+                "company": "B2D",
+                "location": "Not specified",
+                "skills": [
+                    "Computer Vision",
+                    "Deep Learning",
+                    "Keras",
+                    "Machine Learning",
+                    "NLP",
+                    "Python",
+                    "PyTorch",
+                    "TensorFlow"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.016129032258064516,
+                "rerank_score": 6.67448091506958,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-011453",
+                "title": "Senior/ Machine Learning Engineer(NLP)",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Deep Learning",
+                    "Machine Learning",
+                    "NLP",
+                    "PyTorch",
+                    "R"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.015625,
+                "rerank_score": 6.329748153686523,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-003501",
+                "title": "Machine Learning Engineer (NLP)",
+                "company": "Constructor.io",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Azure",
+                    "C++",
+                    "Deep Learning",
+                    "Machine Learning",
+                    "NLP",
+                    "Python",
+                    "PyTorch",
+                    "Rust",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.031099324975891997,
+                "rerank_score": 6.273221492767334,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-000217",
+                "title": "NLP / ASR Research Engineer",
+                "company": "Unit Group",
+                "location": "Not specified",
+                "skills": [
+                    "Deep Learning",
+                    "Git",
+                    "Machine Learning",
+                    "NLP",
+                    "Python",
+                    "PyTorch",
+                    "TensorFlow"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 6.155091285705566,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-016960",
+                "title": "Quantitative Researcher/Machine Learning Expertise",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Deep Learning",
+                    "Machine Learning",
+                    "Natural Language Processing",
+                    "NLP",
+                    "Python",
+                    "PyTorch",
+                    "R",
+                    "TensorFlow"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014925373134328358,
+                "rerank_score": 5.776924133300781,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-016074",
+                "title": "Intern, Machine Learning Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Deep Learning",
+                    "Machine Learning",
+                    "NLP",
+                    "Pandas",
+                    "Python",
+                    "PyTorch",
+                    "Scikit-learn",
+                    "TensorFlow"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.01098901098901099,
+                "rerank_score": 5.712401390075684,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-019138",
+                "title": "Machine Learning Engineer Intern",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "C++",
+                    "Deep Learning",
+                    "Java",
+                    "Machine Learning",
+                    "NLP",
+                    "Python",
+                    "PyTorch",
+                    "R",
+                    "TensorFlow"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014492753623188406,
+                "rerank_score": 5.646120071411133,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-011666",
+                "title": "Machine Learning Scientist - NLP - Vice President - Machine Learning Center of Excellence",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Artificial Intelligence",
+                    "Deep Learning",
+                    "Machine Learning",
+                    "Natural Language Processing",
+                    "NLP",
+                    "NumPy",
+                    "Pandas",
+                    "PyTorch",
+                    "Scikit-learn",
+                    "TensorFlow"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.012987012987012988,
+                "rerank_score": 5.503908634185791,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-010625",
+                "title": "1018206 Machine Learning Engineer, Search & Recommendation - Machine Learning & Deep Learning Engineering Department (MDE)",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Deep Learning",
+                    "Machine Learning",
+                    "Natural Language Processing",
+                    "NLP",
+                    "Python",
+                    "Transformers"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.029030910609857977,
+                "rerank_score": 5.444977283477783,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "Data engineer Spark Kafka ETL data pipelines",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB-024002",
+                "title": "Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Apache Spark",
+                    "Data Engineering",
+                    "ETL",
+                    "Hadoop",
+                    "Java",
+                    "Kafka",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.020163322915616497,
+                "rerank_score": 6.660843849182129,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-014739",
+                "title": "Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Airflow",
+                    "Apache Spark",
+                    "AWS",
+                    "CI/CD",
+                    "Docker",
+                    "ETL",
+                    "Git",
+                    "Hadoop",
+                    "Java",
+                    "Jenkins",
+                    "Kafka",
+                    "Kubernetes",
+                    "Machine Learning",
+                    "Python",
+                    "Scala",
+                    "SQL",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015151515151515152,
+                "rerank_score": 6.653836727142334,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-011573",
+                "title": "Data Engineer - AWS",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Airflow",
+                    "Apache Spark",
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "ETL",
+                    "Kafka",
+                    "Python",
+                    "SQL",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014285714285714285,
+                "rerank_score": 6.241971015930176,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-018422",
+                "title": "Senior Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Airflow",
+                    "Apache Spark",
+                    "CI/CD",
+                    "Data Engineering",
+                    "ETL",
+                    "Google Cloud",
+                    "Kafka",
+                    "Python",
+                    "Scala",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015384615384615385,
+                "rerank_score": 6.2365617752075195,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-022122",
+                "title": "Data Engineer (Spark / Databricks / Snowflake)",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Airflow",
+                    "Apache Spark",
+                    "Data Engineering",
+                    "Kafka",
+                    "Scala",
+                    "SQL",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02548562548562549,
+                "rerank_score": 6.128802299499512,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-025650",
+                "title": "Data Engineer – Databricks",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Airflow",
+                    "Apache Spark",
+                    "Azure",
+                    "CI/CD",
+                    "Data Engineering",
+                    "DevOps",
+                    "Docker",
+                    "ETL",
+                    "Git",
+                    "Google Cloud",
+                    "Kafka",
+                    "Kubernetes",
+                    "Python",
+                    "SQL",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014925373134328358,
+                "rerank_score": 5.982251167297363,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-011558",
+                "title": "Big Data Engineer/Big Data Developer/Data Platform Engineer/Spark/Flink/Kafka/Cloud Data Engineer/Data Infrastructure Architect/Big Data Architect",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Data Engineering",
+                    "Elasticsearch",
+                    "ETL",
+                    "Hadoop",
+                    "Kafka",
+                    "Machine Learning",
+                    "Python",
+                    "Scala",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.011904761904761904,
+                "rerank_score": 5.958051681518555,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-016465",
+                "title": "Big Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Apache Spark",
+                    "AWS",
+                    "Data Engineering",
+                    "ETL",
+                    "Hadoop",
+                    "Kafka",
+                    "Kubernetes",
+                    "Linux",
+                    "Python",
+                    "Scala",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.013333333333333334,
+                "rerank_score": 5.948432922363281,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-021435",
+                "title": "Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Apache Spark",
+                    "AWS",
+                    "CI/CD",
+                    "Data Engineering",
+                    "DevOps",
+                    "Docker",
+                    "DynamoDB",
+                    "ETL",
+                    "Hadoop",
+                    "Jenkins",
+                    "Kafka",
+                    "Python",
+                    "SQL",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.011235955056179775,
+                "rerank_score": 5.925111770629883,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-017992",
+                "title": "Data Engineer",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Data Engineering",
+                    "ETL",
+                    "Kafka",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 5.7332868576049805,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "Data scientist Python SQL statistics analytics",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB-023209",
+                "title": "Data Analys / Data Scientist",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Python",
+                    "R",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015625,
+                "rerank_score": 6.250251770019531,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB004",
+                "title": "Data Scientist",
+                "company": "DataSphere",
+                "location": "Mumbai",
+                "skills": [
+                    "python",
+                    "sql",
+                    "statistics",
+                    "machine learning"
+                ],
+                "experience_years": 1,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.014492753623188406,
+                "rerank_score": 5.654262542724609,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-018130",
+                "title": "Data Analyst/Jr Data Scientist",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Airflow",
+                    "AWS",
+                    "Azure",
+                    "ETL",
+                    "Machine Learning",
+                    "NumPy",
+                    "Pandas",
+                    "Python",
+                    "Scikit-learn",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.016129032258064516,
+                "rerank_score": 5.297112464904785,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-021631",
+                "title": "Data Scientist",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Data Engineering",
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.011627906976744186,
+                "rerank_score": 4.593251705169678,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-009141",
+                "title": "Data Scientist",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Machine Learning",
+                    "NumPy",
+                    "Pandas",
+                    "Python",
+                    "Scikit-learn",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.012195121951219513,
+                "rerank_score": 4.547366142272949,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-017558",
+                "title": "Data Analyst - Banking",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.011111111111111112,
+                "rerank_score": 4.149416923522949,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-022323",
+                "title": "Data Analyst",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "NumPy",
+                    "Pandas",
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 3.841839551925659,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-011708",
+                "title": "Principal Data Scientist – (Python, SQL, ML)",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Deep Learning",
+                    "Google Cloud",
+                    "Machine Learning",
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.015873015873015872,
+                "rerank_score": 3.712301731109619,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-023292",
+                "title": "Data Analytics - Associate",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Data Engineering",
+                    "Machine Learning",
+                    "Pandas",
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015151515151515152,
+                "rerank_score": 3.5096397399902344,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-019969",
+                "title": "Data Analyst Intern - Regional BI & Planning (Summer 2026)",
+                "company": "Not specified",
+                "location": "Not specified",
+                "skills": [
+                    "Python",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.011764705882352941,
+                "rerank_score": 3.337005138397217,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "DevOps engineer Kubernetes Docker AWS CI CD",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB-001474",
+                "title": "DevOps Engineer (AWS)",
+                "company": "Intellias",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Jenkins",
+                    "Kubernetes",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.0264808362369338,
+                "rerank_score": 7.684560298919678,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-002173",
+                "title": "Senior DevOps Engineer",
+                "company": "Mindecs",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Azure",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Kubernetes",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.0136986301369863,
+                "rerank_score": 7.343689918518066,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-003265",
+                "title": "DevOps Engineer",
+                "company": "Uptarget",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Azure",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Jenkins",
+                    "Kubernetes"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015873015873015872,
+                "rerank_score": 7.2181525230407715,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-002682",
+                "title": "AWS Cloud/DevOps Engineer",
+                "company": "Capgemini Engineering Ukraine",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Kubernetes",
+                    "Linux"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.024585477415666093,
+                "rerank_score": 7.035694122314453,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-004875",
+                "title": "DevOps Engineer",
+                "company": "SvitSoftware",
+                "location": "Not specified",
+                "skills": [
+                    "Azure",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Kubernetes"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.014925373134328358,
+                "rerank_score": 6.976318359375,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-002871",
+                "title": "DevOps Engineer",
+                "company": "Uptarget",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Kubernetes",
+                    "R",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.012345679012345678,
+                "rerank_score": 6.849025249481201,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-004162",
+                "title": "Cloud DevOps Engineer",
+                "company": "SoloWay Technologies",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Kubernetes",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.011235955056179775,
+                "rerank_score": 6.7356061935424805,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-000374",
+                "title": "DevOps Engineer",
+                "company": "Virtuace",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Git",
+                    "Kafka",
+                    "Kubernetes"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.016129032258064516,
+                "rerank_score": 6.731536865234375,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-004024",
+                "title": "Senior DevOps Engineer",
+                "company": "N-iX",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Jenkins",
+                    "Kubernetes",
+                    "Python",
+                    "Terraform"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 6.730476379394531,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-005377",
+                "title": "Senior DevOps (AWS) Engineer for Ciklum",
+                "company": "Ciklum",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "DevOps",
+                    "Docker",
+                    "Jenkins",
+                    "Kubernetes",
+                    "Python"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.013888888888888888,
+                "rerank_score": 6.689986228942871,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "Frontend developer React TypeScript JavaScript",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB-001152",
+                "title": "Frontend React Developer",
+                "company": "City24",
+                "location": "Not specified",
+                "skills": [
+                    "CSS",
+                    "HTML",
+                    "JavaScript",
+                    "Next.js",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.027799227799227798,
+                "rerank_score": 8.06467056274414,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-004566",
+                "title": "Frontend React Developer",
+                "company": "Olive Systems",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "JavaScript",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.013333333333333334,
+                "rerank_score": 7.736827850341797,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-000404",
+                "title": "Frontend React developer",
+                "company": "Fractured Byte",
+                "location": "Not specified",
+                "skills": [
+                    "JavaScript",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.027212143650499815,
+                "rerank_score": 7.708255767822266,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-001953",
+                "title": "Frontend (JavaScript and React Native) Developer",
+                "company": "Artkai",
+                "location": "Not specified",
+                "skills": [
+                    "CI/CD",
+                    "Git",
+                    "JavaScript",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02494045116995937,
+                "rerank_score": 7.500943183898926,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-003549",
+                "title": "Front-End React TypeScript Developer",
+                "company": "FutureOne Tech",
+                "location": "Not specified",
+                "skills": [
+                    "JavaScript",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.02821869488536155,
+                "rerank_score": 7.117188453674316,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-002184",
+                "title": "Frontend developer (React native)",
+                "company": "Resorcer",
+                "location": "Not specified",
+                "skills": [
+                    "CI/CD",
+                    "CSS",
+                    "Git",
+                    "JavaScript",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "BM25"
+                ],
+                "rrf_score": 0.011904761904761904,
+                "rerank_score": 7.113552093505859,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-001425",
+                "title": "Frontend Developer",
+                "company": "Devico",
+                "location": "Not specified",
+                "skills": [
+                    "JavaScript",
+                    "Next.js",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.0125,
+                "rerank_score": 7.048789024353027,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-001176",
+                "title": "Front-End Developer React",
+                "company": "Satoshi Tech",
+                "location": "Not specified",
+                "skills": [
+                    "JavaScript",
+                    "Next.js",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.011111111111111112,
+                "rerank_score": 6.974066257476807,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-006091",
+                "title": "React Front-end Developer",
+                "company": "ArtMyWeb",
+                "location": "Not specified",
+                "skills": [
+                    "JavaScript",
+                    "Next.js",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015625,
+                "rerank_score": 6.851763725280762,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-004363",
+                "title": "Senior Frontend React Developer",
+                "company": "K&C",
+                "location": "Not specified",
+                "skills": [
+                    "JavaScript",
+                    "Node.js",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.025252525252525252,
+                "rerank_score": 6.804387092590332,
+                "relevance": null
+            }
+        ]
+    },
+    {
+        "query": "Full stack developer Python React REST APIs",
+        "candidate_count": 10,
+        "candidates": [
+            {
+                "rank": 1,
+                "job_id": "JOB-001946",
+                "title": "Full Stack Software Developer (React.js+Python)",
+                "company": "SummIT",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CI/CD",
+                    "Django",
+                    "JavaScript",
+                    "PostgreSQL",
+                    "Python",
+                    "React",
+                    "REST API",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.01639344262295082,
+                "rerank_score": 7.664588928222656,
+                "relevance": null
+            },
+            {
+                "rank": 2,
+                "job_id": "JOB-000742",
+                "title": "Full Stack Developer (JavaScript / Java)",
+                "company": "Infopulse",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Docker",
+                    "Git",
+                    "Java",
+                    "JavaScript",
+                    "Microservices",
+                    "Python",
+                    "React"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.010526315789473684,
+                "rerank_score": 7.214245796203613,
+                "relevance": null
+            },
+            {
+                "rank": 3,
+                "job_id": "JOB-002702",
+                "title": "Full Stack Developer (Python,React) Miami location",
+                "company": "Global Teams",
+                "location": "Not specified",
+                "skills": [
+                    "CI/CD",
+                    "Django",
+                    "Flask",
+                    "Git",
+                    "Google Cloud",
+                    "Jenkins",
+                    "Microservices",
+                    "MongoDB",
+                    "MySQL",
+                    "PostgreSQL",
+                    "Python",
+                    "React",
+                    "SQL"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.028006267136701922,
+                "rerank_score": 6.596161842346191,
+                "relevance": null
+            },
+            {
+                "rank": 4,
+                "job_id": "JOB-002869",
+                "title": "Full-Stack Developer (Python+React)",
+                "company": "Fluvius",
+                "location": "Not specified",
+                "skills": [
+                    "Python",
+                    "React"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.024320652173913042,
+                "rerank_score": 6.543489933013916,
+                "relevance": null
+            },
+            {
+                "rank": 5,
+                "job_id": "JOB-002928",
+                "title": "Senior Full Stack Developer (English and Russian speaker)",
+                "company": "SalesNash",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "Flask",
+                    "Python",
+                    "React",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.012987012987012988,
+                "rerank_score": 6.529860973358154,
+                "relevance": null
+            },
+            {
+                "rank": 6,
+                "job_id": "JOB-003692",
+                "title": "Full Stack Developer (Python + React.js)",
+                "company": "Diceus",
+                "location": "Not specified",
+                "skills": [
+                    "CSS",
+                    "HTML",
+                    "JavaScript",
+                    "MySQL",
+                    "PostgreSQL",
+                    "Python",
+                    "React"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.026200135226504394,
+                "rerank_score": 6.500253677368164,
+                "relevance": null
+            },
+            {
+                "rank": 7,
+                "job_id": "JOB-005023",
+                "title": "Full Stack Developer (Python + React)",
+                "company": "DTEK",
+                "location": "Not specified",
+                "skills": [
+                    "Azure",
+                    "DevOps",
+                    "Django",
+                    "FastAPI",
+                    "Flask",
+                    "Git",
+                    "JavaScript",
+                    "Linux",
+                    "Microservices",
+                    "MongoDB",
+                    "MySQL",
+                    "PostgreSQL",
+                    "Python",
+                    "React",
+                    "Redis",
+                    "REST API",
+                    "SQL",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.03128054740957967,
+                "rerank_score": 6.469694137573242,
+                "relevance": null
+            },
+            {
+                "rank": 8,
+                "job_id": "JOB-006435",
+                "title": "Full Stack Developer (Python)",
+                "company": "AppsDelivered",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CSS",
+                    "DevOps",
+                    "Django",
+                    "Docker",
+                    "Express.js",
+                    "FastAPI",
+                    "Flask",
+                    "Git",
+                    "Google Cloud",
+                    "HTML",
+                    "Java",
+                    "JavaScript",
+                    "Jenkins",
+                    "Kubernetes",
+                    "MongoDB",
+                    "MySQL",
+                    "Node.js",
+                    "PHP",
+                    "PostgreSQL",
+                    "Python",
+                    "React",
+                    "Ruby"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.022888003086022887,
+                "rerank_score": 6.1715497970581055,
+                "relevance": null
+            },
+            {
+                "rank": 9,
+                "job_id": "JOB-002884",
+                "title": "Full stack developer (React+ Node.js)",
+                "company": "Code&Care",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CSS",
+                    "Docker",
+                    "HTML",
+                    "JavaScript",
+                    "Linux",
+                    "MySQL",
+                    "Node.js",
+                    "React",
+                    "REST API",
+                    "TypeScript"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS",
+                    "BM25"
+                ],
+                "rrf_score": 0.021516164994425865,
+                "rerank_score": 6.0473785400390625,
+                "relevance": null
+            },
+            {
+                "rank": 10,
+                "job_id": "JOB-001977",
+                "title": "Senior Full Stack Developer (Python/ReactJS)",
+                "company": "EvoTalents",
+                "location": "Not specified",
+                "skills": [
+                    "AWS",
+                    "CSS",
+                    "Docker",
+                    "HTML",
+                    "MongoDB",
+                    "Node.js",
+                    "Python",
+                    "React",
+                    "Redis"
+                ],
+                "experience_years": null,
+                "retrieved_by": [
+                    "FAISS"
+                ],
+                "rrf_score": 0.015625,
+                "rerank_score": 5.831402778625488,
+                "relevance": null
+            }
+        ]
+    }
+]

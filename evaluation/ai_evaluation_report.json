@@ -1,0 +1,135 @@
+{
+    "evaluation_type": "LLM-assisted relevance evaluation",
+    "label_source": "Ollama qwen2.5:3b",
+    "relevance_threshold": 2,
+    "query_count": 8,
+    "candidate_count": 80,
+    "metrics": {
+        "precision@5": 0.875,
+        "precision@10": 0.825,
+        "recall@5": 0.5420138888888889,
+        "recall@10": 1.0,
+        "ndcg@5": 0.7602335971569274,
+        "ndcg@10": 0.8940889205460333,
+        "mrr": 1.0
+    },
+    "per_query_results": [
+        {
+            "query": "Python backend developer with FastAPI PostgreSQL Docker",
+            "candidate_count": 10,
+            "relevant_candidates": 9,
+            "metrics": {
+                "precision@5": 0.8,
+                "recall@5": 0.4444444444444444,
+                "ndcg@5": 0.6204431086377277,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.8748080710659217,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "C++ systems programmer Linux multithreading low latency",
+            "candidate_count": 10,
+            "relevant_candidates": 5,
+            "metrics": {
+                "precision@5": 0.6,
+                "recall@5": 0.6,
+                "ndcg@5": 0.6762134226951657,
+                "precision@10": 0.5,
+                "recall@10": 1.0,
+                "ndcg@10": 0.8849605123138912,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "Machine learning engineer PyTorch NLP deep learning",
+            "candidate_count": 10,
+            "relevant_candidates": 9,
+            "metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5555555555555556,
+                "ndcg@5": 0.8777221344374128,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9447646351144908,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "Data engineer Spark Kafka ETL data pipelines",
+            "candidate_count": 10,
+            "relevant_candidates": 10,
+            "metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5,
+                "ndcg@5": 0.9030970842075382,
+                "precision@10": 1.0,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9724705483646786,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "Data scientist Python SQL statistics analytics",
+            "candidate_count": 10,
+            "relevant_candidates": 8,
+            "metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.625,
+                "ndcg@5": 0.7436487957706598,
+                "precision@10": 0.8,
+                "recall@10": 1.0,
+                "ndcg@10": 0.8426122338604892,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "DevOps engineer Kubernetes Docker AWS CI CD",
+            "candidate_count": 10,
+            "relevant_candidates": 10,
+            "metrics": {
+                "precision@5": 1.0,
+                "recall@5": 0.5,
+                "ndcg@5": 0.9250256699929476,
+                "precision@10": 1.0,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9872375505508731,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "Frontend developer React TypeScript JavaScript",
+            "candidate_count": 10,
+            "relevant_candidates": 6,
+            "metrics": {
+                "precision@5": 0.8,
+                "recall@5": 0.6666666666666666,
+                "ndcg@5": 0.5941096898649004,
+                "precision@10": 0.6,
+                "recall@10": 1.0,
+                "ndcg@10": 0.7320840337385139,
+                "mrr": 1.0
+            }
+        },
+        {
+            "query": "Full stack developer Python React REST APIs",
+            "candidate_count": 10,
+            "relevant_candidates": 9,
+            "metrics": {
+                "precision@5": 0.8,
+                "recall@5": 0.4444444444444444,
+                "ndcg@5": 0.7416088716490667,
+                "precision@10": 0.9,
+                "recall@10": 1.0,
+                "ndcg@10": 0.9137737793594077,
+                "mrr": 1.0
+            }
+        }
+    ],
+    "limitations": [
+        "Relevance judgments are AI-generated and have not necessarily been human verified.",
+        "Recall is calculated against the labeled candidate pool, not the entire job corpus.",
+        "Metrics describe the supplied ranked top-10 candidates, not all possible search results."
+    ]
+}
