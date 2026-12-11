@@ -74,7 +74,7 @@ class JobSearchResult(BaseModel):
 
     skills: list[str]
 
-    experience_years: int
+    experience_years: int | None = None
 
     employment_type: str
 

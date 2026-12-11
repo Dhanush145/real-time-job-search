@@ -17,7 +17,7 @@ INDEX_DIR = BASE_DIR / "data" / "faiss"
 
 FAISS_INDEX_PATH = INDEX_DIR / "job_search.index"
 VECTOR_MAPPING_PATH = INDEX_DIR / "vector_mapping.json"
-JOBS_PATH = DATA_DIR / "clean_jobs.json"
+JOBS_PATH = DATA_DIR / "all_jobs.json"
 
 
 class IncrementalIndexingService:
