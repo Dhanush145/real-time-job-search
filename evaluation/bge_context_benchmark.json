@@ -1,0 +1,26 @@
+[
+    {
+        "context": 1024,
+        "tokens_before_truncation": 5093,
+        "score": 0.010209054686129093,
+        "latency_seconds": 0.734,
+        "peak_gpu_memory_gb": 1.087,
+        "status": "SUCCESS"
+    },
+    {
+        "context": 2048,
+        "tokens_before_truncation": 5093,
+        "score": 0.01615283451974392,
+        "latency_seconds": 0.106,
+        "peak_gpu_memory_gb": 1.109,
+        "status": "SUCCESS"
+    },
+    {
+        "context": 4096,
+        "tokens_before_truncation": 5093,
+        "score": 0.02681019715964794,
+        "latency_seconds": 0.274,
+        "peak_gpu_memory_gb": 1.152,
+        "status": "SUCCESS"
+    }
+]
